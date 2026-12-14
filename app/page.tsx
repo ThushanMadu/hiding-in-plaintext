@@ -27,6 +27,7 @@ export default function Home() {
             <a href="#impact">Impact</a>
             <a href="#solution">Solution</a>
             <a href="#how">How it works</a>
+            <Link href="/results">Results</Link>
           </div>
           <Link className="btn sm" href="/demo">▶ Try the demo</Link>
         </div>
